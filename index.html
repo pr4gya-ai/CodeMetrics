@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeMetrics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+  <div class="container">
+    <h1>CodeMetrics</h1>
+    <!-- <p>Analyze your code quality with ease.</p> -->
+
+  <div class="user-container">
+        <p>Enter your username below:</p>
+        <div class="user-input-container">
+            <input type="text" id="enter-username" placeholder="Username">
+            <button id="analyze-btn">Analyze</button>
+        </div>
+  </div>
+  <div class="stats-container">
+    <div class="progress">
+        <div class="progress-item">
+            <div class="easy-progress circle">
+                <span id="easy-label"></span>
+                <p>Easy</p>
+            </div>
+        </div>
+        <div class="progress-item">
+            <div class="medium-progress circle">
+                <span id="medium-label"></span>
+                <p>Medium</p>
+            </div>
+        </div>
+        <div class="progress-item">
+            <div class="difficult-progress circle">
+                <span id="difficult-label"></span>
+                <p>Difficult</p>
+    </div>
+    <div class="stats-cards">
+        <!-- take stats cards from js -->
+    </div>
+  </div>
+
+  </div>
+  <script src="main.js"></script>
+
+</body>
+</html>
